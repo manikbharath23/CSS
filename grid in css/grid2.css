@@ -1,0 +1,26 @@
+
+.container>*{
+background-color: black;
+color: white;
+padding: 10px;
+text-align: center;
+  background-color: greenyellow;
+    color: black;
+    font-size: 30px;
+}
+
+.head{
+    grid-column: 1/4;
+    grid-row: 1;
+  
+}
+.footer{
+    grid-row: 4;
+    grid-column: 1/4;
+}
+.side{
+    grid-row: 2/4;}
+
+.content1{
+grid-column: 2/4;
+}

@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 600px;
+    margin: 50px auto;
+}
+
+.div1{
+    border: 8px solid;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.div2{
+        width: 565px;
+    background-color: rgb(186, 243, 101);
+    position: fixed;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+#h1{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.icons{
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.msg {
+    max-width: 60%;
+    font-size: 22px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 10px;
+    display: block;
+    line-height: 1.4;
+}
+
+.left {
+    background-color: #e5e5e5;
+    margin-right: auto;
+}
+
+.right {
+    background-color: #dcf8c6;
+    margin-left: auto;
+}
+
+.date {
+    text-align: center;
+    background-color: #d8d8d8;
+    width: fit-content;
+    padding: 5px 15px;
+    margin: 20px auto;
+    border-radius: 20px;
+    font-size: 18px;
+    color: #555;
+}
+
+.msg-navbar{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    background-color: #f0f0f0;
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#msg-input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+#send-btn{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #25d366;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}

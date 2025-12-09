@@ -1,0 +1,12 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+p[title]{
+background-color: black;
+color: white;
+}
+p[P2]{
+    background-color: gray;
+    color: aqua;
+}

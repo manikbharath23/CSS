@@ -1,0 +1,73 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/* position : relative */
+/* .box1 h1{
+    position: relative;
+    bottom: 560px;
+    left: 700px;
+width: 9%;
+}  */
+
+/* position : absolute */
+/* 
+.box1{
+width: 250px;
+height: 250px;    
+}
+.box2{
+width: 250px;
+height: 250px;    
+}
+
+.box1{
+        top: 633px;
+    left: 500px;
+}
+.box2{
+    position: absolute;
+     top: 633px;
+    left: 50px;
+    top: 0%;
+} */
+
+/* position : fixed and sticky */
+/* 
+ .div1{
+   border: 2px solid;
+   position: fixed;
+   background-color : blue; 
+   width: 250px;
+   height: 250px;
+   top: 0%;
+  right: 0%;
+ }
+ #h{
+       background-color : rgb(243, 51, 51);
+       top: 35px;
+       bottom: 45%;
+       top: 30px;
+        
+ } */
+
+ .d1{
+border: 2px solid;
+position: relative;
+width: 250px;
+height: 250px;
+top: 0%;
+left: 0%;
+background-color: greenyellow;
+ }
+
+ .d2{
+    position: relative;
+    background-color: palevioletred;
+    z-index: 300px;
+    width: 250px;
+height: 250px;
+top: 0%;
+left: 300px;
+bottom:0%;
+ }

@@ -1,0 +1,85 @@
+/* Universal selctor*/
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/* simple selector with classname 
+.simple{
+border: 2px solid;
+padding: 20px; 
+}
+*/
+/*simple selector with id */
+/*
+#h2{
+       margin-left: 20px;
+    display: inline-block;
+    padding: 50px;
+    border: 2px solid red;
+     width: 260px;
+    height: 310px; 
+}
+*/
+/*simple selector with group */
+/*
+#h1,h2{
+    margin-left: 20px;
+    display: inline-block;
+    padding: 50px;
+    border: 2px solid rgb(0, 255, 0);
+     width: 260px;
+    height: 310px;
+ } 
+ */
+
+ /* combinator selector */
+/* 
+#h1 p{
+border: 6px solid rgb(75, 153, 51);
+background-color: black;
+color: white;
+
+}
+
+.div1 h3{
+    border: 2px rgb(0, 0, 0);
+    background-color: rgb(238, 32, 32);
+color: white;
+} */
+
+ /* Child selector */
+/*
+.div1 > p{
+    border: 2px solid red;
+    background-color: black;
+    color:white;
+} */
+
+/* Adjacent sibling selector */
+
+/* 
+h1+p+p+p{
+    color: red;
+    border: 2px solid;
+    background-color: blue;
+    color: black;
+} */
+
+/* General sibling selector */
+
+
+.div2~h1{
+    border: 2px solid;
+    background-color: black;
+    color: red;
+}
+.div2~p{
+     border: 2px solid;
+   background-color: pink;
+}
+
+.div3~h3{
+ border: 2px solid;
+background-color: aquamarine;
+color: green;
+}

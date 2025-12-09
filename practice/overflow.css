@@ -1,0 +1,14 @@
+*{
+    margin: 0%;
+    padding : 0%;
+}
+
+.container-1{
+    border: 2px solid;
+    height: 250px;
+    width: 175px;
+overflow: hidden;
+/* overflow: scroll; */
+box: shadow 5px;
+
+}

@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/* .a1{
+    border: 2px solid red;
+
+    width: 50px;
+}
+.a2{
+    border: 2px solid red;
+    width: 50in;
+}
+.a3{
+    border: 2px solid red;
+
+    width: 50cm;
+}
+.a4{
+    border: 2px solid red;
+    width: 50mm;
+} */
+
+.r1{
+        border: 2px solid red;
+width: 20%;
+   overflow: auto;
+}
+.r2{
+        border: 2px solid red;
+width: 20em;
+}
+.r3{
+        border: 2px solid red;
+        overflow: auto;
+        padding: 20px;
+width: 50vw;
+height: 50vh;
+}
